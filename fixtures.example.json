@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "owner/repo",
+    "pr": 12345,
+    "issue": 67890,
+    "notes": "Replace with a real merged PR that closes the issue"
+  },
+  {
+    "repo": "owner/repo",
+    "pr": 12346,
+    "issue": 67891,
+    "notes": "Replace with a real merged PR that closes the issue"
+  },
+  {
+    "repo": "owner/repo",
+    "pr": 12347,
+    "issue": 67892,
+    "notes": "Replace with a real merged PR that closes the issue"
+  },
+  {
+    "repo": "owner/repo",
+    "pr": 12348,
+    "issue": 67893,
+    "notes": "Replace with a real merged PR that closes the issue"
+  },
+  {
+    "repo": "owner/repo",
+    "pr": 12349,
+    "issue": 67894,
+    "notes": "Replace with a real merged PR that closes the issue"
+  }
+]

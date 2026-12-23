@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "honojs/hono",
+    "pr": 5705,
+    "issue": 5692,
+    "notes": "fix(utils/types): JSONParsed recursion"
+  },
+  {
+    "repo": "honojs/hono",
+    "pr": 5609,
+    "issue": 5605,
+    "notes": "fix(client): JSON media type with whitespace"
+  },
+  {
+    "repo": "honojs/hono",
+    "pr": 5608,
+    "issue": 5581,
+    "notes": "fix(cookie): case-insensitive __Secure-/__Host-"
+  },
+  {
+    "repo": "unjs/h3",
+    "pr": 1585,
+    "issue": 1584,
+    "notes": "fix(static): indexNames slash join"
+  },
+  {
+    "repo": "unjs/h3",
+    "pr": 1624,
+    "issue": 1623,
+    "notes": "fix(cache): honor request methods"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "spike-octokit",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "spike": "tsx --env-file-if-exists=.env src/spike.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "octokit": "^5.0.7",
+    "tar": "^8.1.5"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+.env
+dist/
+*.tar.gz
+snapshots/
+.DS_Store
